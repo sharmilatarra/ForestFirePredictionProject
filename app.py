@@ -1,10 +1,9 @@
-from twilio.rest import Client
+from dotenv import load_dotenv
+import os
 
-# 🔔 Twilio Config
-ACCOUNT_SID = "ACd0e0f8b00d2433cf131d740a3b86beef"
-AUTH_TOKEN = "204c813c676d35b9906a3f9f1a8f5887"
-TWILIO_NUMBER = "+12295459798"   # your Twilio number
-YOUR_NUMBER = "+91XXXXXXXXXX"   # your phone number
+load_dotenv()
+
+API_KEY = os.getenv("OPENWEATHER_API_KEY")
 from flask import Flask, render_template, request
 from model import predict_fire
 from flask import send_file
@@ -20,7 +19,6 @@ import time
 
 app = Flask(__name__)
 
-API_KEY = "39c557bcf9972286926f363dcc48c0f6"  # 🔑 add your key
 
 
 
