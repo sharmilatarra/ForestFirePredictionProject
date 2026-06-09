@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+report.txt
+static/graph.png
+get-pip.py
